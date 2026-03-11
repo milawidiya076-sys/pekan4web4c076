@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Data Mahasiswa</title>
+<style>
+body{
+    background-color: powderblue;
+    font-family: Arial, sans-serif;
+}
+
+h1{
+    text-align: center;
+    color: blue;
+    font-size: 50px;
+}
+
+table{
+    width: 60%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th, td{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th{
+    background-color: lightgray;
+}
+
+tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+</style>
+</head>
+<body>
+<h1>I'm Mila</h1>
+<table>
+<tr>
+    <th>NIM</th>
+    <th>Kelas</th>
+    <th>Kampus</th>
+</tr>
+<tr>
+    <td>240631100076</td>
+    <td>4C</td>
+    <td>UTM</td>
+</tr>
+
+</table>
+
+<p style="font-size:20px;color:green;text-courier:center;">
+NIM ku 240631100076
+</p>
+
+<p style="font-size:20px;color:black;text-justify:center;">
+Aku kelas 4C
+</p>
+
+<p style="text-align:center;">
+Aku kuliah di UTM
+</p>
+<a href="https://siakad.trunojoyo.ac.id" target="Mila">Visit siakad utm_Mila!</a>
+</body>
+</html>
+
+
